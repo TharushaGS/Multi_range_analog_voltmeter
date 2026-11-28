@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [Analog_Voltmeter.PrjPcb]
+   Generated File[final_PCB-Plated.TXT]
+   Generated File[final_PCB-NonPlated.TXT]
+   Generated File[final_PCB.LDP]
+   Generated File[final_PCB.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 16:20:30 On 29/09/2026

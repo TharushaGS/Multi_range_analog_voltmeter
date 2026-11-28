@@ -1,0 +1,32 @@
+%TF.GenerationSoftware,Altium Limited,Altium Designer,23.9.2 (47)*%
+G04 Layer_Color=0*
+%FSLAX45Y45*%
+%MOMM*%
+%TF.SameCoordinates,59043A9C-10F9-49F7-ACCF-7B70F7066E08*%
+%TF.FilePolarity,Positive*%
+%TF.FileFunction,NonPlated,1,2,NPTH,Drill*%
+%TF.Part,Single*%
+G01*
+G75*
+%TA.AperFunction,OtherDrill,Pad Free-8 (2.5mm,2.5mm)*%
+%ADD64C,3.20000*%
+%TA.AperFunction,OtherDrill,Pad Free-11 (57.5mm,2.5mm)*%
+%ADD65C,3.20000*%
+%TA.AperFunction,OtherDrill,Pad Free-10 (57.5mm,67.5mm)*%
+%ADD66C,3.20000*%
+%TA.AperFunction,OtherDrill,Pad Free-9 (2.5mm,67.5mm)*%
+%ADD67C,3.20000*%
+D64*
+X250000Y250000D02*
+D03*
+D65*
+X5750000D02*
+D03*
+D66*
+Y6750000D02*
+D03*
+D67*
+X250000D02*
+D03*
+%TF.MD5,cdcc96530f879d90ce2a30eea22b2c5a*%
+M02*

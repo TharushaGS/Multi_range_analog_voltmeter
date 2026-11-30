@@ -63,6 +63,6 @@ The team simulated the circuit in **NI Multisim** and tested it on a breadboard 
 Department of Electronic and Telecommunication Engineering, University of Moratuwa, Sri Lanka
 
 - [Tharusha Samaranayake](https://github.com/TharushaGS)
-- H. W. K. K. Hansakodi
-- H. N. D. Hapuarachchi
-- W. G. I. D. Jayathissa
+- [H. W. K. K. Hansakodi](https://github.com/Kalhara-Hfor)
+- [H. N. D. Hapuarachchi](https://github.com/NxWxM)
+- [W. G. I. D. Jayathissa](https://github.com/ishara-mora)
